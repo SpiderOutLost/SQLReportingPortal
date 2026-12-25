@@ -1,0 +1,25 @@
+{
+  "packages": [
+    {
+      "name": "base",
+      "description": "Базовый отчёт: сырые данные и итоги по хабам и категориям",
+      "templates": ["daily_totals", "hub_daily_summary", "category_daily"]
+    },
+    {
+      "name": "plan_fact",
+      "description": "План и факт",
+      "templates": ["plan_vs_fact", "plan_fact_union"]
+    },
+    {
+      "name": "analytics",
+      "description": "Аналитика: дерево категорий, рейтинг хабов, накопительные показатели",
+      "templates": ["category_tree_totals", "region_hub_rank", "running_orders"]
+    },
+    {
+      "name": "all",
+      "description": "Все запросы",
+      "templates": ["daily_totals", "hub_daily_summary", "category_daily", "plan_fact_union",
+                    "plan_vs_fact", "category_tree_totals", "region_hub_rank", "running_orders"]
+    }
+  ]
+}
